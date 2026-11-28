@@ -12,9 +12,9 @@ I'm a Full Stack AI Engg. based in Noida. Most of my time goes into Finding real
 
 Right now I'm:
 
-- working on **WebMerged An Agency**, Building Product For Own & Clients
-- learning **Devops & AI Things**
-- open to **Internship/Job**
+- Working on **WebMerged An Agency**, Building Product For Own & Clients
+- Learning **Devops & AI Things**
+- Open to **Internship/Job**
 
 ### What I work with
 
