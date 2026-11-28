@@ -39,7 +39,7 @@ Right now I'm:
 - Made 100k+ INR through Blogging (Tech, and Movies Blogs) before 17
 ### Find me
 
-[LinkedIn](https://linkedin.com/in/raghuvarjha) · [Portfolio](https://raghuvarjha.com) · [Email](mailto:raghuvar.dev@gmail.com]) · [X / Twitter](https://x.com/_Raghuvar)
+[LinkedIn](https://linkedin.com/in/raghuvar-jha) · [Portfolio](https://raghuvarjha.com) · [Email](mailto:raghuvar.dev@gmail.com]) · [X / Twitter](https://x.com/_Raghuvar)
 
 <!-- Optional: remove this if you don't want stats on your profile -->
 <p>
